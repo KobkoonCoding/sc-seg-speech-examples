@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SC-SEG speech examples</title>
+<style>
+  :root { --fg:#1d1d1f; --muted:#5f6368; --bg:#ffffff; --card:#f5f6f8; --line:#dde1e6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e8eaed; --muted:#a0a4a8; --bg:#16181b; --card:#22252a; --line:#33373d; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:32px 16px 48px; }
+  h1 { font-size:1.35rem; margin:0 0 4px; }
+  p.lead { color:var(--muted); margin:0 0 28px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:10px;
+            padding:18px 18px 8px; margin-bottom:20px; scroll-margin-top:16px; }
+  h2 { font-size:1.1rem; margin:0 0 12px; }
+  .row { margin-bottom:14px; }
+  .row span { display:block; font-weight:600; margin-bottom:4px; }
+  audio { width:100%; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Speech examples</h1>
+  <p class="lead">A Chebyshev-accelerated subgradient extragradient method for variational inequalities in Hilbert spaces: degraded and SC-SEG-refined recordings (8&nbsp;kHz, 9&nbsp;s).</p>
+
+  <section id="male">
+    <h2>Male recording (Online Resource 1)</h2>
+    <div class="row"><span>Degraded</span><audio controls preload="none" src="m_chaos.wav"></audio></div>
+    <div class="row"><span>Refined by SC-SEG</span><audio controls preload="none" src="m_refined.wav"></audio></div>
+  </section>
+
+  <section id="female">
+    <h2>Female recording (Online Resource 2)</h2>
+    <div class="row"><span>Degraded</span><audio controls preload="none" src="w_chaos.wav"></audio></div>
+    <div class="row"><span>Refined by SC-SEG</span><audio controls preload="none" src="w_refined.wav"></audio></div>
+  </section>
+  <p class="lead" style="margin-top:8px">Clean recordings: LibriSpeech corpus, dev-clean utterances 251-136532-0000 (male) and 2412-153954-0004 (female); V. Panayotov, G. Chen, D. Povey, S. Khudanpur, ICASSP 2015, <a href="https://www.openslr.org/12">openslr.org/12</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. The audio was resampled to 8&nbsp;kHz, trimmed, degraded with a chaotic gain and refined by the authors.</p>
+</main>
+</body>
+</html>
